@@ -10,3 +10,5 @@ A simple tool for converting temperatures.
 
 ## Purpose
 To make temperature conversion simple.
+## Usage
+Enter a temperature and select the units to convert between them.
