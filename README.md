@@ -12,3 +12,5 @@ A simple tool for converting temperatures.
 To make temperature conversion simple.
 ## Usage
 Enter a temperature and select the units to convert between them.
+## Example
+Convert 0 degrees Celsius into 32 degrees Fahrenheit.
