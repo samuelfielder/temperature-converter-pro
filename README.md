@@ -14,3 +14,5 @@ To make temperature conversion simple.
 Enter a temperature and select the units to convert between them.
 ## Example
 Convert 0 degrees Celsius into 32 degrees Fahrenheit.
+## Project Goals
+Make temperature conversions simple and accurate.
