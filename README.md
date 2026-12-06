@@ -16,3 +16,6 @@ Enter a temperature and select the units to convert between them.
 Convert 0 degrees Celsius into 32 degrees Fahrenheit.
 ## Project Goals
 Make temperature conversions simple and accurate.
+## Key Benefits
+- Multiple temperature units
+- Convenient conversions
