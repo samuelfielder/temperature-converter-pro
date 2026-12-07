@@ -19,3 +19,5 @@ Make temperature conversions simple and accurate.
 ## Key Benefits
 - Multiple temperature units
 - Convenient conversions
+## Future Improvements
+- Improve decimal precision options.
