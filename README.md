@@ -21,3 +21,5 @@ Make temperature conversions simple and accurate.
 - Convenient conversions
 ## Future Improvements
 - Improve decimal precision options.
+## Usage Tips
+Select the correct temperature units before conversion.
