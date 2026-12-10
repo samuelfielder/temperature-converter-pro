@@ -23,3 +23,5 @@ Make temperature conversions simple and accurate.
 - Improve decimal precision options.
 ## Usage Tips
 Select the correct temperature units before conversion.
+## Testing Checklist
+- [ ] Verify Celsius and Fahrenheit conversion results.
